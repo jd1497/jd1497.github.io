@@ -1,4 +1,3 @@
-
 # Jia Li Dong | Professional & Research Portfolio
 
 **Data Scientist | Data Engineer | Applied AI Researcher**
