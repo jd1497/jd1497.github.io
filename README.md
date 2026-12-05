@@ -1,6 +1,8 @@
 # Jia Li Dong | Professional & Research Portfolio
 
 **Data Scientist | Data Engineer | Applied AI Researcher**
+
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
